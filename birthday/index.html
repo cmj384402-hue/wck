@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>祝王琪琪生日快乐 ♡</title>
+<meta name="theme-color" content="#272026">
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#1b1519;color:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+main{min-height:100svh;display:grid;place-items:center}
+.poster{width:min(100%,480px);height:100svh;min-height:580px;position:relative;background-color:#252125;background-position:center;background-size:cover;overflow:hidden}
+.poster::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.65),transparent 38%,transparent 57%,rgba(0,0,0,.66))}
+.words{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:clamp(45px,8vh,90px) 15px 8vh;text-align:center;text-shadow:0 2px 16px #000c}
+h1{font-family:"STKaiti","Kaiti SC","KaiTi",serif;font-size:clamp(31px,8vw,43px);font-weight:600;line-height:1.6;letter-spacing:.05em;margin:0;color:#fff6e6}
+.heart{font-size:45px;color:#ffdbdf;line-height:2}
+.end{font-family:Georgia,"STKaiti",serif;font-size:clamp(27px,7vw,38px);font-style:italic;letter-spacing:.02em}
+@media(min-width:700px){main{padding:16px}.poster{height:min(900px,94svh);border-radius:18px;box-shadow:0 20px 70px #0009}}
+</style>
+</head>
+<body><main><article class="poster" id="poster"><div class="words"><section><h1>祝王琪琪生日快乐</h1><div class="heart">♡</div></section><div class="end">小静 love you</div></div></article></main>
+<script>fetch('./photo.b64').then(r=>r.text()).then(x=>{document.getElementById('poster').style.backgroundImage="url(data:image/webp;base64,"+x.trim()+")"}).catch(()=>{});</script>
+</body></html>
